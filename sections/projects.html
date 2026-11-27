@@ -1,0 +1,59 @@
+<h2 class="sec">Projects</h2>
+<p class="lede">Things I built, and what each one actually taught me.</p>
+
+<div class="card">
+  <div class="row">
+    <h3>Satellite ship detection<span class="tag">3rd place</span></h3>
+    <span class="meta">2026</span>
+  </div>
+  <p class="stack">YOLOv8 &middot; ONNX &middot; SAHI &middot; PyTorch &middot; Gradio</p>
+  <ul>
+    <li>mAP50 0.872 on a leakage-free split: overlapping tiles grouped by perceptual hashing and ORB, so no near-duplicate crosses into the test set. A random split would have leaked 1,617 groups.</li>
+    <li>SAHI slicing for wide swaths, recovering ships cut by tile seams.</li>
+    <li>Isotonic calibration cutting expected calibration error 13&times;, and a 47k-parameter gate that skips 40.2% of empty tiles while keeping 98.8% of ships.</li>
+    <li>An error analysis of every mistake on the test set, which found that about a third of the false alarms were ships the labels had missed.</li>
+  </ul>
+  <p><a href="https://github.com/oblhdj/satellite-ship-detection">Repository and dashboard &rarr;</a></p>
+</div>
+
+<div class="card">
+  <div class="row">
+    <h3>PitchMind</h3>
+    <span class="meta">2026 &middot; Microsoft &times; Premier League hackathon</span>
+  </div>
+  <p class="stack">Microsoft Agent Framework &middot; Azure AI Foundry (Phi-4) &middot; Event Hubs &middot; Container Apps &middot; Next.js</p>
+  <ul>
+    <li>Live multilingual football commentary from a team of agents: an orchestrator routes each moment to a writer, a persona agent adapts the tone, a language agent translates.</li>
+    <li>A verifier checks every number against the events cited before anything airs, and sends unsupported drafts back.</li>
+    <li>A producer studio where a person can hold or approve each insight and see which agents touched it.</li>
+    <li>Deployed on Azure Container Apps with Managed Identity. The hard part turned out to be surviving a 20 RPM model quota: a shared rate limiter, a retry chain that reads retry-after, and a verified template fallback.</li>
+  </ul>
+  <p><a href="https://github.com/oblhdj/pitchmind">Repository &rarr;</a></p>
+</div>
+
+<div class="card">
+  <div class="row">
+    <h3>GoTounes</h3>
+    <span class="meta">2025 &ndash; present &middot; founder</span>
+  </div>
+  <p class="stack">Next.js &middot; React &middot; TypeScript &middot; Supabase (PostgreSQL) &middot; Tailwind &middot; Flutter</p>
+  <p>A travel discovery platform for Tunisia: OAuth login, submission moderation, reviews and an admin dashboard, hardened with PostgreSQL Row Level Security, a Content Security Policy and server-side validation. Currently offline while I rebuild the API on Spring Boot.</p>
+</div>
+
+<div class="card">
+  <div class="row">
+    <h3>GPU kernels and tile Cholesky</h3>
+    <span class="meta">2026 &middot; Al-Khwarizmi Tour</span>
+  </div>
+  <p class="stack">CUDA &middot; C++ &middot; Julia</p>
+  <p>A rank-1 update and a batched small-matrix GEMM in CUDA, reaching roughly 2.7&times; cuBLAS at the benchmark size through register blocking, chosen by a benchmark harness that kept a ledger of every variant tried. Plus a GPU tile Cholesky factorisation in Julia on an HPC cluster.</p>
+  <p><a href="https://github.com/oblhdj/akt26_gpu_dev">Repository &rarr;</a></p>
+</div>
+
+<div class="card">
+  <div class="row">
+    <h3>Martian Map</h3>
+    <span class="meta">2026 &middot; NASA Space Apps Challenge</span>
+  </div>
+  <p>A drone laser-ranging simulator flown over a USGS one-metre elevation model of the Mount Sharp area, planning hazard-aware landing sites along a real rover route. I worked on the data and validation side, including a sand-detection model that cut false alarms sharply against the baseline.</p>
+</div>

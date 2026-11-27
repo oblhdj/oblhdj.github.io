@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oussema Ben Elhadj</title>
+<meta name="description" content="Computer engineering student in Sfax, Tunisia. AI, machine learning and full-stack engineering.">
+
+<meta property="og:title" content="Oussema Ben Elhadj">
+<meta property="og:description" content="Computer engineering student in Sfax, Tunisia. AI, machine learning and full-stack engineering.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://oblhdj.github.io/">
+<meta name="twitter:card" content="summary">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="wrap">
+
+<!-- ===================================================================
+     SIDEBAR  —  edit here and it changes everywhere
+     =================================================================== -->
+<aside>
+  <!-- Drop a square photo in this folder named me.jpg.
+       If the file is missing the image removes itself, so nothing breaks. -->
+  <img class="avatar" src="me.jpg" alt="Oussema Ben Elhadj"
+       width="96" height="96" onerror="this.remove()">
+
+  <h1>Oussema Ben Elhadj<span class="dot">.</span></h1>
+  <p class="role">Computer engineering student</p>
+  <p class="where">Sfax, Tunisia</p>
+
+  <div class="sb">
+    <h2>Recent roles</h2>
+    <p class="item">AI Developer Intern, STRAT.IN
+      <span class="sub">remote, Canada &middot; Jun&ndash;Oct 2026</span></p>
+    <p class="item">Cybersecurity &amp; ML Intern, LeaderTech
+      <span class="sub">Sfax &middot; Jun&ndash;Jul 2026</span></p>
+  </div>
+
+  <div class="sb">
+    <h2>Next</h2>
+    <p class="item">Erasmus+ exchange, Vytautas Magnus University
+      <span class="sub">Kaunas &middot; Feb&ndash;Jun 2027</span></p>
+  </div>
+
+  <div class="sb">
+    <h2>Links</h2>
+    <a href="https://github.com/oblhdj">github.com/oblhdj</a>
+    <a href="https://linkedin.com/in/oussema-benelhadj">linkedin.com/in/oussema-benelhadj</a>
+    <span>
+      <a href="mailto:benelhadjoussema@gmail.com" style="display:inline">benelhadjoussema@gmail.com</a>
+      <button class="copy" id="copymail" type="button" hidden
+              data-mail="benelhadjoussema@gmail.com">copy</button>
+    </span>
+  </div>
+
+  <div class="sb">
+    <h2>Download</h2>
+    <a class="btn" href="cv.pdf">R&eacute;sum&eacute; / CV</a>
+  </div>
+
+</aside>
+
+<!-- ===================================================================
+     CONTENT
+     Each tab's content lives in sections/<name>.html
+     To add a tab: add a button below, then create sections/<name>.html
+     =================================================================== -->
+<main>
+  <nav id="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" aria-selected="true"  data-tab="home">Home</button>
+    <button role="tab" aria-selected="false" data-tab="research"   tabindex="-1">Research</button>
+    <button role="tab" aria-selected="false" data-tab="projects"   tabindex="-1">Projects</button>
+    <button role="tab" aria-selected="false" data-tab="experience" tabindex="-1">Experience</button>
+    <button role="tab" aria-selected="false" data-tab="leadership" tabindex="-1">Leadership</button>
+    <button role="tab" aria-selected="false" data-tab="education"  tabindex="-1">Education</button>
+    <button role="tab" aria-selected="false" data-tab="skills"     tabindex="-1">Skills</button>
+  </nav>
+
+  <div id="content" role="tabpanel" aria-live="polite">
+    <p class="loading">Loading&hellip;</p>
+  </div>
+
+  <noscript>
+    <p>This site loads each section with JavaScript. With it off, the sections are
+    readable directly: <a href="sections/home.html">home</a>,
+    <a href="sections/research.html">research</a>,
+    <a href="sections/projects.html">projects</a>,
+    <a href="sections/experience.html">experience</a>,
+    <a href="sections/leadership.html">leadership</a>,
+    <a href="sections/education.html">education</a>,
+    <a href="sections/skills.html">skills</a>.</p>
+  </noscript>
+
+  <footer>Hosted on GitHub Pages.</footer>
+</main>
+
+</div>
+</body>
+</html>
